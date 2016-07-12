@@ -6,7 +6,7 @@ Goal
 Roles
 - Employee. Can take and return books, can add new books to the library.
 
-Use cases
+[Use cases](Use-cases)
 
 Screens:
 - Book
